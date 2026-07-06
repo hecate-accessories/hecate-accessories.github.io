@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HECATE ACCESSORIES</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">
+        <img src="image0.jpeg" alt="HECATE Logo">
+        <span>HECATE ACCESSORIES</span>
+    </div>
+
+    <nav>
+        <a href="index.html">Գլխավոր</a>
+        <a href="products.html">Տեսականի</a>
+        <a href="#about">Մեր մասին</a>
+        <a href="#contact">Կապ</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+
+    <div class="hero-text">
+        <p class="small-title">Handmade Jewelry</p>
+        <h1>Եղիր միակ կրողը</h1>
+        <a href="products.html" class="btn">Դիտել տեսականին</a>
+    </div>
+
+    <!-- SLIDER -->
+<div class="slider-box">
+
+    <h2 class="new-title">Նոր տեսականի</h2>
+
+    <div class="slider">
+        <img class="slide active" src="731761368_18055473953762379_3924247635248627842_n.jpg">
+        <img class="slide" src="731037617_18055658300762379_2034299192640164602_n.jpg">
+        <img class="slide" src="731053522_18055187750762379_4183671305063451479_n.jpg">
+    </div>
+
+    <div class="controls">
+        <button class="prev">‹</button>
+        <button class="next">›</button>
+    </div>
+
+</div>
+
+</section>
+
+<!-- COLLECTION -->
+<section class="collection">
+
+    <h2>Տեսականի</h2>
+
+    <div class="products">
+
+        <div class="card">
+            <img src="731761167_18055473941762379_776031520268402922_n.jpg">
+            <h3>Մատանիներ</h3>
+            <a href="rings.html" class="buy-btn">Դիտել</a>
+        </div>
+
+        <div class="card">
+            <img src="685818872_18047655035762379_7778481908795189918_n.jpg">
+            <h3>Ականջօղեր</h3>
+            <a href="earrings.html" class="buy-btn">Դիտել</a>
+        </div>
+
+        <div class="card">
+            <img src="731053522_18055187750762379_4183671305063451479_n.jpg">
+            <h3>Թևնոցներ</h3>
+            <a href="bracelets.html" class="buy-btn">Դիտել</a>
+        </div>
+
+        <div class="card">
+            <img src="470697434_17988378242762379_1611661061633608460_n.jpg">
+            <h3>Կախազարդեր</h3>
+            <a href="pendants.html" class="buy-btn">Դիտել</a>
+        </div>
+        <div class="card">
+            <img src="733194943_18056623907762379_424803063849933204_n.jpg">
+            <h3>Պոլիմեռային կավե տեսականի</h3>
+            <a href="polymer.html" class="buy-btn">Դիտել</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="collection">
+    <h2>Մեր մասին</h2>
+    <p style="text-align:center; max-width:700px; margin:auto; color:#555;">
+        HECATE ACCESSORIES-ը ստեղծում է յուրահատուկ ձեռագործ զարդեր՝
+
+        համադրելով նրբություն, ոճ և անհատականություն։ Զարդերի մեծ մասը ստեղծվում է մեկ օրինակով, ուստի ձեռք բերելով, կլինեք միակ կրողը:
+    </p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="collection">
+    <h2>Կապ մեզ հետ</h2>
+
+    <p style="text-align:center;">
+        Instagram:
+        <a href="https://instagram.com/hecate._.accessories" target="_blank">
+            @hecate._.accessories
+        </a>
+    </p>
+</section>
+
+<!-- FIXED SLIDER SCRIPT -->
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+    let index = 0;
+    const slides = document.querySelectorAll(".slide");
+    const nextBtn = document.querySelector(".next");
+    const prevBtn = document.querySelector(".prev");
+
+    if (!slides.length) return;
+
+    function show(i){
+        slides.forEach(s => s.classList.remove("active"));
+        slides[i].classList.add("active");
+    }
+
+    function next(){
+        index = (index + 1) % slides.length;
+        show(index);
+    }
+
+    function prev(){
+        index = (index - 1 + slides.length) % slides.length;
+        show(index);
+    }
+
+    nextBtn.addEventListener("click", next);
+    prevBtn.addEventListener("click", prev);
+
+    show(index);
+});
+</script>
+
+</body>
+</html>
